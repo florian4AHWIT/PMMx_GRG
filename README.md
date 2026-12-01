@@ -17,7 +17,7 @@ Ordner `4ahwit-x/`.
 | [`2026-11-10_km7-02-chi-quadrat/`](2026-11-10_km7-02-chi-quadrat/) | KM7-02 Chi-Quadrat-Test — Unabhängigkeit, Anpassung, Transfer (inkl. `ergebnisse/`) |
 | [`2026-11-17_selbststudium-t-test/`](2026-11-17_selbststudium-t-test/) | KM7-01 z-/t-Test — Lösung + Feedback zur Lektion |
 
-Weitere abgegebene Datei: [`Schulübung/2026-12-01PMM_Chi^2.ods`](Schulübung/2026-12-01PMM_Chi^2.ods).
+Weitere abgegebene Datei: [`Schulübung/2026-12-01PMM_Chi^2.xlsx`](Schulübung/2026-12-01PMM_Chi^2.xlsx).
 
 Weiteres Material: [`Hausübungen/hü/hausaufgabe1.md`](Hausübungen/hü/hausaufgabe1.md),
 [`Schulübung/demo.R`](Schulübung/demo.R).
